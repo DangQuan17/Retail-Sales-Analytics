@@ -1,0 +1,3 @@
+﻿ClusterID,ClusterName,StoreCount,MedianCustomersPerOpenDay,MedianSalesPerCustomer,MedianSalesPerOpenDay,MedianPromoSalesDifferencePct,MedianCompetitionDistance,MissingCompetitionDistanceCount,StoreShare
+1,C1 - Lower traffic / Higher spending,735,593.11681643,10.38839506,6235.30612245,0.42338081,4375.00000000,3,0.65919283
+2,C2 - Higher traffic / Lower spending,380,936.88868595,7.84551575,7274.62319676,0.35562336,495.00000000,0,0.34080717

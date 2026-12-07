@@ -1,0 +1,2 @@
+﻿InputRows,OpenRows,Stores,DateStart,DateEnd,SelectedK,SilhouetteScore,MeanSeedARI,PCAExplainedVariancePC1,PCAExplainedVariancePC2,PCAExplainedVarianceTotal,MissingDistanceCount,DistanceImputationMedian,CompleteCaseRefitARI,RandomState,NInit,MinPromoAndNonPromoDays
+1017209,844392,1115,2013-01-01,2015-07-31,2,0.30281738,1.00000000,0.47722093,0.25458156,0.73180249,3,2325.00000000,1.00000000,42,30,263

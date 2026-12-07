@@ -1,0 +1,19 @@
+{
+  "InputRows": 1017209,
+  "OpenRows": 844392,
+  "Stores": 1115,
+  "DateStart": "2013-01-01",
+  "DateEnd": "2015-07-31",
+  "SelectedK": 2,
+  "SilhouetteScore": 0.3028173828673748,
+  "MeanSeedARI": 1.0,
+  "PCAExplainedVariancePC1": 0.47722093272879546,
+  "PCAExplainedVariancePC2": 0.25458155737847893,
+  "PCAExplainedVarianceTotal": 0.7318024901072744,
+  "MissingDistanceCount": 3,
+  "DistanceImputationMedian": 2325.0,
+  "CompleteCaseRefitARI": 1.0,
+  "RandomState": 42,
+  "NInit": 30,
+  "MinPromoAndNonPromoDays": 263
+}
